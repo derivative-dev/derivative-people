@@ -1,7 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
 import WButton from "@/components/washington/WButton";
-import IanPic from "../profile-pictures/ian-kan.jpg";
 
 export default function Home() {
   const interns = [
@@ -10,7 +9,7 @@ export default function Home() {
       name: "Ian Kan",
       intro: "Frontend + Backend intern, Summer 2025. Built several Washington UI components and authentication middleware for the backend.",
       href: "/ian-kan",
-      imageSrc: IanPic,
+      imageSrc: "/profile-pictures/ian-kan.jpg",
     },
   ];
 

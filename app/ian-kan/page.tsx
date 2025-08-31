@@ -311,11 +311,6 @@ export default function IanKanShowcasePage() {
         </div>
 
         <ModalDemo />
-        <div>
-          <a className="text-sm underline hover:no-underline" href="#top">
-            Back to top
-          </a>
-        </div>
       </section>
 
       <section id="backend" className="space-y-6">
@@ -368,6 +363,11 @@ module.exports = async function requireAuth(req, res, next) {
           </pre>
         </div>
       </section>
+      <div>
+          <a className="text-sm underline hover:no-underline" href="#top">
+            Back to top
+          </a>
+        </div>
     </div>
   );
 }
